@@ -1,0 +1,23 @@
+# Dados brutos e sensíveis (LGPD)
+etl/raw/*
+!etl/raw/.gitkeep
+*.csv
+*.xlsx
+*.xls
+*.dbf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
+
+# Ambiente e SO
+.env
+.env.local
+.DS_Store
