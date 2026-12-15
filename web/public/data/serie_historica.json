@@ -1,0 +1,68 @@
+{
+  "municipio": "Rondonópolis",
+  "uf": "MT",
+  "codigo_ibge": "5107602",
+  "populacao_2025": 263708,
+  "anual": [
+    {
+      "ano": 2020,
+      "dengue": 1259,
+      "chikungunya": 0,
+      "zika": 1,
+      "obitos_dengue": 2,
+      "obitos_chik": 0,
+      "iip_medio": 0.97
+    },
+    {
+      "ano": 2021,
+      "dengue": 82,
+      "chikungunya": 0,
+      "zika": 0,
+      "obitos_dengue": 1,
+      "obitos_chik": 0,
+      "iip_medio": 0.69
+    },
+    {
+      "ano": 2022,
+      "dengue": 321,
+      "chikungunya": 0,
+      "zika": 0,
+      "obitos_dengue": 0,
+      "obitos_chik": 0,
+      "iip_medio": 0.7
+    },
+    {
+      "ano": 2023,
+      "dengue": 2337,
+      "chikungunya": 5,
+      "zika": 3,
+      "obitos_dengue": 4,
+      "obitos_chik": 0,
+      "iip_medio": 1.01
+    },
+    {
+      "ano": 2024,
+      "dengue": 563,
+      "chikungunya": 733,
+      "zika": 2,
+      "obitos_dengue": 0,
+      "obitos_chik": 0,
+      "iip_medio": 1.35
+    },
+    {
+      "ano": 2025,
+      "dengue": 2150,
+      "chikungunya": 6144,
+      "zika": 4,
+      "obitos_dengue": 0,
+      "obitos_chik": 2,
+      "iip_medio": 1.12
+    }
+  ],
+  "parcial_2026_se34": {
+    "dengue": 34,
+    "chikungunya": 10,
+    "zika": 0,
+    "iip_medio": 0.77
+  }
+}
