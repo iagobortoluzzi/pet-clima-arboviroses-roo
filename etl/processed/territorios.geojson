@@ -1,0 +1,220 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "bairro_key": "VILA OPERARIA",
+        "nome": "Vila Operária",
+        "estrato_liraa": 1,
+        "iip": 2.9,
+        "risco_iip": "alerta",
+        "casos_2025": {
+          "dengue": 310,
+          "chikungunya": 890,
+          "zika": 0
+        },
+        "mock": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.668,
+              -16.458
+            ],
+            [
+              -54.651999999999994,
+              -16.458
+            ],
+            [
+              -54.651999999999994,
+              -16.442
+            ],
+            [
+              -54.668,
+              -16.442
+            ],
+            [
+              -54.668,
+              -16.458
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bairro_key": "CENTRO",
+        "nome": "Centro",
+        "estrato_liraa": 2,
+        "iip": 1.4,
+        "risco_iip": "alerta",
+        "casos_2025": {
+          "dengue": 240,
+          "chikungunya": 620,
+          "zika": 0
+        },
+        "mock": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.648,
+              -16.473
+            ],
+            [
+              -54.632,
+              -16.473
+            ],
+            [
+              -54.632,
+              -16.457
+            ],
+            [
+              -54.648,
+              -16.457
+            ],
+            [
+              -54.648,
+              -16.473
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bairro_key": "JARDIM ATLANTICO",
+        "nome": "Jardim Atlântico",
+        "estrato_liraa": 3,
+        "iip": 3.8,
+        "risco_iip": "alerta",
+        "casos_2025": {
+          "dengue": 280,
+          "chikungunya": 950,
+          "zika": 0
+        },
+        "mock": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.628,
+              -16.488
+            ],
+            [
+              -54.611999999999995,
+              -16.488
+            ],
+            [
+              -54.611999999999995,
+              -16.472
+            ],
+            [
+              -54.628,
+              -16.472
+            ],
+            [
+              -54.628,
+              -16.488
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bairro_key": "PARQUE UNIVERSITARIO",
+        "nome": "Parque Universitário",
+        "estrato_liraa": 4,
+        "iip": 2.1,
+        "risco_iip": "alerta",
+        "casos_2025": {
+          "dengue": 190,
+          "chikungunya": 540,
+          "zika": 0
+        },
+        "mock": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.613,
+              -16.468
+            ],
+            [
+              -54.596999999999994,
+              -16.468
+            ],
+            [
+              -54.596999999999994,
+              -16.452
+            ],
+            [
+              -54.613,
+              -16.452
+            ],
+            [
+              -54.613,
+              -16.468
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bairro_key": "JARDIM PRIMAVERA",
+        "nome": "Jardim Primavera",
+        "estrato_liraa": 5,
+        "iip": 0.8,
+        "risco_iip": "satisfatorio",
+        "casos_2025": {
+          "dengue": 120,
+          "chikungunya": 310,
+          "zika": 0
+        },
+        "mock": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -54.653000000000006,
+              -16.493
+            ],
+            [
+              -54.637,
+              -16.493
+            ],
+            [
+              -54.637,
+              -16.477
+            ],
+            [
+              -54.653000000000006,
+              -16.477
+            ],
+            [
+              -54.653000000000006,
+              -16.493
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
